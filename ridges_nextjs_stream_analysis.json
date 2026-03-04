@@ -1,0 +1,13 @@
+{
+  "total_chunks": 285,
+  "validator_chunks": 1,
+  "score_chunks": 6,
+  "sample_validator_data": [
+    "[1,\"2e:[\\\"$\\\",\\\"$L34\\\",null,{\\\"isBenchmarkAgent\\\":true,\\\"evaluations\\\":[{\\\"evaluation_id\\\":\\\"4b7810fb-d125-4183-bfa4-d53282ba1f57\\\",\\\"agent_id\\\":\\\"4d25cfec-24ce-41ff-9744-1f73a1d02cc1\\\",\\\"validator_hotkey\\\":\\\"benchmark_validator\\\",\\\"set_id\\\":-1,\\\"evaluation_set_group\\\":\\\"validator\\\",\\\"created_at\\\":\\\"$D2025-12-13T21:20:02.459Z\\\",\\\"finished_at\\\":null,\\\"runs\\\":[{\\\"evaluation_run_id\\\":\\\"765cbe6b-93d0-4baf-bf98-8b9a41215815\\\",\\\"evaluation_id\\\":\\\"4b7810fb-d125-4183-bfa4-d53282ba1f57\\\",\\\"problem_name\\\""
+  ],
+  "sample_score_data": [
+    "[1,\"diff --git a/.gitignore b/.gitignore\\nnew file mode 100644\\nindex 0000000..2d44e4d\\n--- /dev/null\\n+++ b/.gitignore\\n@@ -0,0 +1,2 @@\\n+src/agent.py\\n+src/agent_runner.py\\ndiff --git a/main.py b/main.py\\nindex 59adad6..19f2f66 100644\\n--- a/main.py\\n+++ b/main.py\\n@@ -1,2 +1,34 @@\\n def score(word",
+    "[1,\"diff --git a/.gitignore b/.gitignore\\nnew file mode 100644\\nindex 0000000..2d44e4d\\n--- /dev/null\\n+++ b/.gitignore\\n@@ -0,0 +1,2 @@\\n+src/agent.py\\n+src/agent_runner.py\\ndiff --git a/main.py b/main.py\\nindex cd8a981..8c717bb 100644\\n--- a/main.py\\n+++ b/main.py\\n@@ -1,11 +1,50 @@\\n class Allergies:\\n \\n     def __init__(self, score",
+    "[1,\"diff --git a/main.py b/main.py\\nindex d64452f..3cb5212 100644\\n--- a/main.py\\n+++ b/main.py\\n@@ -1,18 +1,32 @@\\n # Score categories.\\n # Change the values as you see fit.\\n-YACHT = None\\n-ONES = None\\n-TWOS = None\\n-THREES = None\\n-FOURS = None\\n-FIVES = None\\n-SIXES = None\\n-FULL_HOUSE = None\\n-FOUR_OF_A_KIND = None\\n-LITTLE_STRAIGHT = None\\n-BIG_STRAIGHT = None\\n-CHOICE = None\\n+YACHT = lambda dice: 50 if len(set(dice"
+  ]
+}

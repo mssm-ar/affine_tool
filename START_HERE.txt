@@ -1,0 +1,48 @@
+================================================================================
+🚀 START YOUR RIDGES DASHBOARD SERVER
+================================================================================
+
+Your dashboard is ready! Here's how to make it publicly accessible:
+
+## QUICKEST WAY - Start on This Server:
+
+1. Install dependencies:
+   pip install flask gunicorn requests
+
+2. Start the server:
+   cd /root/120_new/affine
+   ./start_server.sh
+
+3. Your dashboard will be at:
+   http://YOUR_SERVER_IP:5000
+
+   (Replace YOUR_SERVER_IP with this server's public IP address)
+
+## If you're on a cloud server (AWS, DigitalOcean, etc.):
+
+1. Make sure port 5000 is open in your firewall
+2. Run the commands above
+3. Share the URL with anyone!
+
+## For a Real Domain Name:
+
+Deploy to a cloud platform (free options):
+
+- Heroku: heroku.com
+- Railway: railway.app  
+- Render: render.com
+- Vercel: vercel.com
+
+See DEPLOYMENT_GUIDE.md for detailed instructions.
+
+================================================================================
+READY TO START NOW?
+================================================================================
+
+Run this command:
+
+    cd /root/120_new/affine && pip install flask gunicorn requests && ./start_server.sh
+
+Then visit: http://YOUR_SERVER_IP:5000
+
+================================================================================

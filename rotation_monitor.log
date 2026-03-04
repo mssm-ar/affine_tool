@@ -1,0 +1,1149 @@
+======================================================================
+🔬 ROTATION MONITOR - Collecting Random Outputs
+======================================================================
+Target samples: 624
+Check interval: 300s (5.0 min)
+======================================================================
+
+[2026-01-13 03:32:27] Check #1
+🔄 Initialized (rotation_at: 1768271727)
+
+[2026-01-13 03:32:27] Check #2
+✓ No rotation yet (next in ~3.0 min)
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #3: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #4: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #5: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #6: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #7: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #8: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #9: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #10: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #11: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #12: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #13: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #14: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #15: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #16: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #17: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #18: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #19: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #20: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #21: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #22: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #23: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #24: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #25: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #26: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #27: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #28: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #29: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #30: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #31: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #32: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #33: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #34: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #35: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #36: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #37: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #38: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #39: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #40: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #41: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #42: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #43: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #44: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #45: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #46: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #47: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #48: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #49: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #50: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #51: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #52: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #53: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #54: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #55: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #56: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #57: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #58: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #59: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #60: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #61: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #62: Failed to fetchhttps://api.affine.io/api/v1/config
+⚠️  Check #63: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #64: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #65: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #66: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #67: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #68: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #69: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #70: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #71: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #72: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #73: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #74: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #75: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #76: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #77: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #78: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #79: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #80: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #81: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #82: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #83: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #84: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #85: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #86: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #87: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #88: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #89: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #90: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #91: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #92: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #93: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #94: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #95: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #96: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #97: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #98: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #99: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #100: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #101: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #102: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #103: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #104: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #105: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #106: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #107: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #108: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #109: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #110: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #111: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #112: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #113: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #114: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #115: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #116: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #117: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #118: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #119: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #120: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #121: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #122: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #123: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #124: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #125: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #126: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #127: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #128: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #129: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #130: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #131: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #132: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #133: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #134: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #135: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #136: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #137: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #138: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #139: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #140: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #141: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #142: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #143: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #144: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #145: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #146: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #147: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #148: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #149: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #150: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #151: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #152: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #153: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #154: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #155: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #156: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #157: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #158: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #159: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #160: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #161: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #162: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #163: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #164: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #165: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #166: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #167: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #168: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #169: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #170: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #171: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #172: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #173: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #174: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #175: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #176: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #177: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #178: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #179: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #180: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #181: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #182: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #183: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #184: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #185: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #186: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #187: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #188: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #189: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #190: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #191: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #192: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #193: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #194: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #195: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #196: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #197: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #198: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #199: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #200: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #201: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #202: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #203: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #204: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #205: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #206: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #207: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #208: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #209: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #210: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #211: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #212: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #213: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #214: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #215: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #216: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #217: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #218: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #219: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #220: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #221: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #222: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #223: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #224: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #225: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #226: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #227: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #228: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #229: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #230: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #231: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #232: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #233: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #234: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #235: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #236: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #237: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #238: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #239: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #240: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #241: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #242: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #243: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #244: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #245: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #246: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #247: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #248: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #249: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #250: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #251: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #252: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #253: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #254: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #255: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #256: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #257: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #258: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #259: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #260: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #261: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #262: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #263: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #264: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #265: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #266: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #267: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #268: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #269: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #270: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #271: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #272: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #273: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #274: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #275: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #276: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #277: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #278: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #279: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #280: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #281: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #282: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #283: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #284: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #285: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #286: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #287: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #288: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #289: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #290: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #291: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #292: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #293: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #294: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #295: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #296: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #297: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #298: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #299: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #300: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #301: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #302: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #303: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #304: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #305: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #306: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #307: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #308: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #309: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #310: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #311: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #312: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #313: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #314: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #315: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #316: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #317: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #318: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #319: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #320: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #321: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #322: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #323: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #324: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #325: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #326: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #327: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #328: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #329: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #330: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #331: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #332: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #333: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #334: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #335: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #336: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #337: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #338: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #339: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #340: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #341: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #342: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #343: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #344: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #345: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #346: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #347: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #348: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #349: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #350: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #351: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #352: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #353: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #354: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #355: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #356: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #357: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #358: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #359: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #360: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #361: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #362: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #363: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #364: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #365: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #366: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #367: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #368: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #369: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #370: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #371: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #372: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #373: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #374: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #375: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #376: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #377: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #378: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #379: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #380: Failed to fetch
+❌ Failed to fetch: HTTPSConnectionPool(host='api.affine.io', port=443): Read timed out. (read timeout=10)
+⚠️  Check #381: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #382: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #383: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #384: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #385: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #386: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #387: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #388: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #389: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #390: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #391: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #392: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #393: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #394: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #395: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #396: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #397: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #398: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #399: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #400: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #401: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #402: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #403: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #404: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #405: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #406: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #407: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #408: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #409: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #410: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #411: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #412: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #413: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #414: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #415: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #416: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #417: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #418: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #419: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #420: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #421: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #422: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #423: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #424: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #425: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #426: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #427: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #428: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #429: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #430: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #431: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #432: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #433: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #434: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #435: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #436: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #437: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #438: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #439: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #440: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #441: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #442: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #443: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #444: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #445: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #446: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #447: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #448: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #449: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #450: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #451: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #452: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #453: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #454: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #455: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #456: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #457: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #458: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #459: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #460: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #461: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #462: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #463: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #464: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #465: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #466: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #467: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #468: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #469: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #470: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #471: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #472: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #473: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #474: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #475: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #476: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #477: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #478: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #479: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #480: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #481: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #482: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #483: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #484: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #485: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #486: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #487: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #488: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #489: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #490: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #491: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #492: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #493: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #494: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #495: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #496: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #497: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #498: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #499: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #500: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #501: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #502: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #503: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #504: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #505: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #506: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #507: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #508: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #509: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #510: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #511: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #512: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #513: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #514: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #515: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #516: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #517: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #518: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #519: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #520: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #521: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #522: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #523: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #524: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #525: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #526: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #527: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #528: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #529: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #530: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #531: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #532: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #533: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #534: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #535: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #536: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #537: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #538: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #539: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #540: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #541: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #542: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #543: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #544: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #545: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #546: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #547: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #548: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #549: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #550: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #551: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #552: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #553: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #554: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #555: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #556: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #557: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #558: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #559: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #560: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #561: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #562: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #563: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #564: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #565: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #566: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #567: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #568: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #569: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #570: Failed to fetch
+❌ Failed to fetch: 403 Client Error: Forbidden for url: https://api.affine.io/api/v1/config
+⚠️  Check #571: Failed to fetch

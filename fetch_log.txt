@@ -1,0 +1,70 @@
+============================================================
+Smart Affine Sample Fetcher via Tor
+============================================================
+
+Configuration:
+  Miner UID: 164
+  Environment: LGC-v2
+  Task IDs: 5 tasks
+  Output Directory: /root/120_new/affine/datasets_training/datasets_LGC
+  Score Threshold: 0.9
+  Tor Proxy: socks5://127.0.0.1:9050
+
+Checking Tor connection...
+  ✓ Connected via Tor IP: 185.220.101.24
+
+[1/5] Task 29...
+  🆕 NEW task - fetching...
+  [DEBUG] URL: https://api.affine.io/api/v1/samples/uid/164/LGC-v2/29
+  [DEBUG] Response status: 404
+  [DEBUG] Error response: {"detail":"Sample not found in sample results or task pool for UID=164, env=LGC-v2, task_id=29"}
+  ✗ Failed: {"detail":"Sample not found in sample results or task pool for UID=164, env=LGC-v2, task_id=29"}
+    HTTP 404
+  [DEBUG] Error saved to: /root/120_new/affine/datasets_training/datasets_LGC/29.error.json
+
+[2/5] Task 38...
+  🆕 NEW task - fetching...
+  [DEBUG] URL: https://api.affine.io/api/v1/samples/uid/164/LGC-v2/38
+  [DEBUG] Response status: 404
+  [DEBUG] Error response: {"detail":"Sample not found in sample results or task pool for UID=164, env=LGC-v2, task_id=38"}
+  ✗ Failed: {"detail":"Sample not found in sample results or task pool for UID=164, env=LGC-v2, task_id=38"}
+    HTTP 404
+  [DEBUG] Error saved to: /root/120_new/affine/datasets_training/datasets_LGC/38.error.json
+
+[3/5] Task 64...
+  🆕 NEW task - fetching...
+  [DEBUG] URL: https://api.affine.io/api/v1/samples/uid/164/LGC-v2/64
+  [DEBUG] Response status: 404
+  [DEBUG] Error response: {"detail":"Sample not found in sample results or task pool for UID=164, env=LGC-v2, task_id=64"}
+  ✗ Failed: {"detail":"Sample not found in sample results or task pool for UID=164, env=LGC-v2, task_id=64"}
+    HTTP 404
+  [DEBUG] Error saved to: /root/120_new/affine/datasets_training/datasets_LGC/64.error.json
+
+[4/5] Task 170...
+  🆕 NEW task - fetching...
+  [DEBUG] URL: https://api.affine.io/api/v1/samples/uid/164/LGC-v2/170
+  [DEBUG] Response status: 404
+  [DEBUG] Error response: {"detail":"Sample not found in sample results or task pool for UID=164, env=LGC-v2, task_id=170"}
+  ✗ Failed: {"detail":"Sample not found in sample results or task pool for UID=164, env=LGC-v2, task_id=170"}
+    HTTP 404
+  [DEBUG] Error saved to: /root/120_new/affine/datasets_training/datasets_LGC/170.error.json
+
+[5/5] Task 259...
+  🆕 NEW task - fetching...
+  [DEBUG] URL: https://api.affine.io/api/v1/samples/uid/164/LGC-v2/259
+  [DEBUG] Response status: 404
+  [DEBUG] Error response: {"detail":"Sample not found in sample results or task pool for UID=164, env=LGC-v2, task_id=259"}
+  ✗ Failed: {"detail":"Sample not found in sample results or task pool for UID=164, env=LGC-v2, task_id=259"}
+    HTTP 404
+  [DEBUG] Error saved to: /root/120_new/affine/datasets_training/datasets_LGC/259.error.json
+
+============================================================
+Summary:
+  ✅ Saved (score > 0.9): 0
+  ⏭️  Skipped (already good): 0
+  ⚠️  Below threshold: 0
+  ✗ Failed: 5
+  Total tasks: 5
+
+Results saved to: /root/120_new/affine/datasets_training/datasets_LGC
+============================================================

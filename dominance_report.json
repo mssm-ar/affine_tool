@@ -1,0 +1,691 @@
+{
+  "summary": {
+    "total_miners": 17,
+    "active_miners": 6,
+    "total_dominance_relations": 31
+  },
+  "miners": [
+    {
+      "uid": 65,
+      "hotkey": "5H4PmD8Z",
+      "model": "bluecolor/Affine-e4-d3-30",
+      "full_model": "bluecolor/Affine-e4-d3-30",
+      "scores": {
+        "game": 35.8,
+        "game_threshold": 39.21,
+        "game_count": 198,
+        "lgc": 88.08,
+        "lgc_threshold": 91.09,
+        "lgc_count": 260,
+        "print": 11.71,
+        "print_threshold": 15.12,
+        "print_count": 200,
+        "product": 36924.72,
+        "average": 45.2
+      },
+      "weight": 0.3004,
+      "is_active": true,
+      "dominance": {
+        "dominates_count": 6,
+        "dominated_by_count": 0,
+        "dominates_uids": [
+          66,
+          55,
+          21,
+          213,
+          137,
+          28
+        ],
+        "dominated_by_uids": [],
+        "net_dominance": 6
+      },
+      "model_info": {
+        "base_model": null,
+        "file_size": null,
+        "parameters": null,
+        "architecture": null,
+        "error": "Skipped (use --fetch-hf to enable)"
+      }
+    },
+    {
+      "uid": 66,
+      "hotkey": "5D1we6Ke",
+      "model": "kennedyantonio0301/Affine",
+      "full_model": "kennedyantonio0301/Affine",
+      "scores": {
+        "game": 36.91,
+        "game_threshold": 40.65,
+        "game_count": 167,
+        "lgc": 87.6,
+        "lgc_threshold": 90.78,
+        "lgc_count": 242,
+        "print": 11.54,
+        "print_threshold": 14.93,
+        "print_count": 199,
+        "product": 37312.47,
+        "average": 45.35
+      },
+      "weight": 0.0,
+      "is_active": false,
+      "dominance": {
+        "dominates_count": 5,
+        "dominated_by_count": 1,
+        "dominates_uids": [
+          55,
+          21,
+          213,
+          137,
+          28
+        ],
+        "dominated_by_uids": [
+          65
+        ],
+        "net_dominance": 4
+      },
+      "model_info": {
+        "base_model": null,
+        "file_size": null,
+        "parameters": null,
+        "architecture": null,
+        "error": "Skipped (use --fetch-hf to enable)"
+      }
+    },
+    {
+      "uid": 204,
+      "hotkey": "5GThruQa",
+      "model": "duohuang/Affine-tf3-5GThr",
+      "full_model": "duohuang/Affine-tf3-5GThr",
+      "scores": {
+        "game": 38.75,
+        "game_threshold": 42.2,
+        "game_count": 199,
+        "lgc": 77.31,
+        "lgc_threshold": 81.2,
+        "lgc_count": 260,
+        "print": 18.57,
+        "print_threshold": 22.7,
+        "print_count": 200,
+        "product": 55631.31,
+        "average": 44.88
+      },
+      "weight": 0.0,
+      "is_active": false,
+      "dominance": {
+        "dominates_count": 4,
+        "dominated_by_count": 1,
+        "dominates_uids": [
+          213,
+          83,
+          137,
+          28
+        ],
+        "dominated_by_uids": [
+          88
+        ],
+        "net_dominance": 3
+      },
+      "model_info": {
+        "base_model": null,
+        "file_size": null,
+        "parameters": null,
+        "architecture": null,
+        "error": "Skipped (use --fetch-hf to enable)"
+      }
+    },
+    {
+      "uid": 88,
+      "hotkey": "5EnMpEGR",
+      "model": "duohuang/Affine-tf1-5EnMp",
+      "full_model": "duohuang/Affine-tf1-5EnMp",
+      "scores": {
+        "game": 40.11,
+        "game_threshold": 43.6,
+        "game_count": 197,
+        "lgc": 75.38,
+        "lgc_threshold": 79.39,
+        "lgc_count": 260,
+        "print": 18.3,
+        "print_threshold": 22.41,
+        "print_count": 199,
+        "product": 55329.9,
+        "average": 44.6
+      },
+      "weight": 3.8929,
+      "is_active": true,
+      "dominance": {
+        "dominates_count": 3,
+        "dominated_by_count": 0,
+        "dominates_uids": [
+          204,
+          83,
+          28
+        ],
+        "dominated_by_uids": [],
+        "net_dominance": 3
+      },
+      "model_info": {
+        "base_model": null,
+        "file_size": null,
+        "parameters": null,
+        "architecture": null,
+        "error": "Skipped (use --fetch-hf to enable)"
+      }
+    },
+    {
+      "uid": 55,
+      "hotkey": "5DiAkp5Z",
+      "model": "22oseni/Affine-Jake-5DiAk",
+      "full_model": "22oseni/Affine-Jake-5DiAk",
+      "scores": {
+        "game": 31.78,
+        "game_threshold": 36.89,
+        "game_count": 83,
+        "lgc": 84.07,
+        "lgc_threshold": 88.14,
+        "lgc_count": 182,
+        "print": 0.0,
+        "print_threshold": 2.0,
+        "print_count": 131,
+        "product": 0.0,
+        "average": 38.62
+      },
+      "weight": 0.0,
+      "is_active": false,
+      "dominance": {
+        "dominates_count": 3,
+        "dominated_by_count": 2,
+        "dominates_uids": [
+          21,
+          213,
+          137
+        ],
+        "dominated_by_uids": [
+          65,
+          66
+        ],
+        "net_dominance": 1
+      },
+      "model_info": {
+        "base_model": null,
+        "file_size": null,
+        "parameters": null,
+        "architecture": null,
+        "error": "Skipped (use --fetch-hf to enable)"
+      }
+    },
+    {
+      "uid": 248,
+      "hotkey": "5HHK6NYR",
+      "model": "kiwikiw/Affine-0002-5HHK6",
+      "full_model": "kiwikiw/Affine-0002-5HHK6",
+      "scores": {
+        "game": 30.58,
+        "game_threshold": 33.85,
+        "game_count": 199,
+        "lgc": 76.31,
+        "lgc_threshold": 80.35,
+        "lgc_count": 249,
+        "print": 9.25,
+        "print_threshold": 12.32,
+        "print_count": 200,
+        "product": 21585.43,
+        "average": 38.71
+      },
+      "weight": 0.0,
+      "is_active": false,
+      "dominance": {
+        "dominates_count": 3,
+        "dominated_by_count": 0,
+        "dominates_uids": [
+          138,
+          213,
+          137
+        ],
+        "dominated_by_uids": [],
+        "net_dominance": 3
+      },
+      "model_info": {
+        "base_model": null,
+        "file_size": null,
+        "parameters": null,
+        "architecture": null,
+        "error": "Skipped (use --fetch-hf to enable)"
+      }
+    },
+    {
+      "uid": 138,
+      "hotkey": "5EKwUe6a",
+      "model": "alexHeihei/affine-pua3-5E",
+      "full_model": "alexHeihei/affine-pua3-5E",
+      "scores": {
+        "game": 31.65,
+        "game_threshold": 34.96,
+        "game_count": 198,
+        "lgc": 78.85,
+        "lgc_threshold": 82.65,
+        "lgc_count": 260,
+        "print": 0.38,
+        "print_threshold": 2.38,
+        "print_count": 200,
+        "product": 948.33,
+        "average": 36.96
+      },
+      "weight": 0.0,
+      "is_active": false,
+      "dominance": {
+        "dominates_count": 2,
+        "dominated_by_count": 1,
+        "dominates_uids": [
+          213,
+          137
+        ],
+        "dominated_by_uids": [
+          248
+        ],
+        "net_dominance": 1
+      },
+      "model_info": {
+        "base_model": null,
+        "file_size": null,
+        "parameters": null,
+        "architecture": null,
+        "error": "Skipped (use --fetch-hf to enable)"
+      }
+    },
+    {
+      "uid": 21,
+      "hotkey": "5FNYZtqd",
+      "model": "22oseni/Affine-cake-5FNYZ",
+      "full_model": "22oseni/Affine-cake-5FNYZ",
+      "scores": {
+        "game": 27.97,
+        "game_threshold": 32.9,
+        "game_count": 83,
+        "lgc": 85.64,
+        "lgc_threshold": 89.47,
+        "lgc_count": 188,
+        "print": 0.0,
+        "print_threshold": 2.0,
+        "print_count": 119,
+        "product": 0.0,
+        "average": 37.87
+      },
+      "weight": 0.0,
+      "is_active": false,
+      "dominance": {
+        "dominates_count": 2,
+        "dominated_by_count": 3,
+        "dominates_uids": [
+          213,
+          137
+        ],
+        "dominated_by_uids": [
+          65,
+          66,
+          55
+        ],
+        "net_dominance": -1
+      },
+      "model_info": {
+        "base_model": null,
+        "file_size": null,
+        "parameters": null,
+        "architecture": null,
+        "error": "Skipped (use --fetch-hf to enable)"
+      }
+    },
+    {
+      "uid": -1,
+      "hotkey": "SYSTEM-1",
+      "model": "affine/GLM-4.7",
+      "full_model": "affine/GLM-4.7",
+      "scores": {
+        "game": 32.09,
+        "game_threshold": 35.47,
+        "game_count": 191,
+        "lgc": 54.95,
+        "lgc_threshold": 59.96,
+        "lgc_count": 222,
+        "print": 22.19,
+        "print_threshold": 26.63,
+        "print_count": 197,
+        "product": 39128.64,
+        "average": 36.41
+      },
+      "weight": 3.1012,
+      "is_active": true,
+      "dominance": {
+        "dominates_count": 1,
+        "dominated_by_count": 0,
+        "dominates_uids": [
+          162
+        ],
+        "dominated_by_uids": [],
+        "net_dominance": 1
+      },
+      "model_info": {
+        "base_model": null,
+        "file_size": null,
+        "parameters": null,
+        "architecture": null,
+        "error": "Skipped (use --fetch-hf to enable)"
+      }
+    },
+    {
+      "uid": 83,
+      "hotkey": "5EXDeevN",
+      "model": "EdmondMillion/affine-7-5E",
+      "full_model": "EdmondMillion/affine-7-5E",
+      "scores": {
+        "game": 38.87,
+        "game_threshold": 42.32,
+        "game_count": 199,
+        "lgc": 75.38,
+        "lgc_threshold": 79.39,
+        "lgc_count": 260,
+        "print": 15.32,
+        "print_threshold": 19.16,
+        "print_count": 198,
+        "product": 44887.92,
+        "average": 43.19
+      },
+      "weight": 0.0,
+      "is_active": false,
+      "dominance": {
+        "dominates_count": 1,
+        "dominated_by_count": 2,
+        "dominates_uids": [
+          28
+        ],
+        "dominated_by_uids": [
+          88,
+          204
+        ],
+        "net_dominance": -1
+      },
+      "model_info": {
+        "base_model": null,
+        "file_size": null,
+        "parameters": null,
+        "architecture": null,
+        "error": "Skipped (use --fetch-hf to enable)"
+      }
+    },
+    {
+      "uid": 213,
+      "hotkey": "5FbTRGqF",
+      "model": "tom6979/Affine-N1x-5FbTRG",
+      "full_model": "tom6979/Affine-N1x-5FbTRG",
+      "scores": {
+        "game": 32.87,
+        "game_threshold": 37.63,
+        "game_count": 97,
+        "lgc": 79.53,
+        "lgc_threshold": 83.66,
+        "lgc_count": 215,
+        "print": 0.56,
+        "print_threshold": 2.56,
+        "print_count": 148,
+        "product": 1463.92,
+        "average": 37.65
+      },
+      "weight": 0.0,
+      "is_active": false,
+      "dominance": {
+        "dominates_count": 1,
+        "dominated_by_count": 7,
+        "dominates_uids": [
+          137
+        ],
+        "dominated_by_uids": [
+          248,
+          138,
+          65,
+          66,
+          55,
+          21,
+          204
+        ],
+        "net_dominance": -6
+      },
+      "model_info": {
+        "base_model": null,
+        "file_size": null,
+        "parameters": null,
+        "architecture": null,
+        "error": "Skipped (use --fetch-hf to enable)"
+      }
+    },
+    {
+      "uid": 162,
+      "hotkey": "5Fy3k4SR",
+      "model": "vera6/affine-multi",
+      "full_model": "vera6/affine-multi",
+      "scores": {
+        "game": 34.47,
+        "game_threshold": 37.89,
+        "game_count": 193,
+        "lgc": 53.51,
+        "lgc_threshold": 59.01,
+        "lgc_count": 185,
+        "print": 25.61,
+        "print_threshold": 30.73,
+        "print_count": 164,
+        "product": 47237.38,
+        "average": 37.86
+      },
+      "weight": 1.7981,
+      "is_active": true,
+      "dominance": {
+        "dominates_count": 0,
+        "dominated_by_count": 1,
+        "dominates_uids": [],
+        "dominated_by_uids": [
+          -1
+        ],
+        "net_dominance": -1
+      },
+      "model_info": {
+        "base_model": null,
+        "file_size": null,
+        "parameters": null,
+        "architecture": null,
+        "error": "Skipped (use --fetch-hf to enable)"
+      }
+    },
+    {
+      "uid": 18,
+      "hotkey": "5CVCNATZ",
+      "model": "hO61qjpwxu/Affine-med-e4-",
+      "full_model": "hO61qjpwxu/Affine-med-e4-",
+      "scores": {
+        "game": 40.95,
+        "game_threshold": 44.44,
+        "game_count": 198,
+        "lgc": 73.85,
+        "lgc_threshold": 77.93,
+        "lgc_count": 260,
+        "print": 9.86,
+        "print_threshold": 13.04,
+        "print_count": 197,
+        "product": 29818.19,
+        "average": 41.55
+      },
+      "weight": 0.2944,
+      "is_active": true,
+      "dominance": {
+        "dominates_count": 0,
+        "dominated_by_count": 0,
+        "dominates_uids": [],
+        "dominated_by_uids": [],
+        "net_dominance": 0
+      },
+      "model_info": {
+        "base_model": null,
+        "file_size": null,
+        "parameters": null,
+        "architecture": null,
+        "error": "Skipped (use --fetch-hf to enable)"
+      }
+    },
+    {
+      "uid": -2,
+      "hotkey": "SYSTEM-2",
+      "model": "affine/DeepSeek-V3.2-Spec",
+      "full_model": "affine/DeepSeek-V3.2-Spec",
+      "scores": {
+        "game": 27.95,
+        "game_threshold": 31.19,
+        "game_count": 192,
+        "lgc": 55.74,
+        "lgc_threshold": 60.6,
+        "lgc_count": 235,
+        "print": 15.06,
+        "print_threshold": 18.87,
+        "print_count": 198,
+        "product": 23462.47,
+        "average": 32.92
+      },
+      "weight": 0.3709,
+      "is_active": true,
+      "dominance": {
+        "dominates_count": 0,
+        "dominated_by_count": 0,
+        "dominates_uids": [],
+        "dominated_by_uids": [],
+        "net_dominance": 0
+      },
+      "model_info": {
+        "base_model": null,
+        "file_size": null,
+        "parameters": null,
+        "architecture": null,
+        "error": "Skipped (use --fetch-hf to enable)"
+      }
+    },
+    {
+      "uid": 232,
+      "hotkey": "5Dec9MEq",
+      "model": "RoggerAI/affine_h4_s_5Dec",
+      "full_model": "RoggerAI/affine_h4_s_5Dec",
+      "scores": {
+        "game": 42.15,
+        "game_threshold": 45.67,
+        "game_count": 197,
+        "lgc": 86.92,
+        "lgc_threshold": 90.06,
+        "lgc_count": 260,
+        "print": 9.81,
+        "print_threshold": 12.97,
+        "print_count": 200,
+        "product": 35940.68,
+        "average": 46.29
+      },
+      "weight": 0.0,
+      "is_active": false,
+      "dominance": {
+        "dominates_count": 0,
+        "dominated_by_count": 0,
+        "dominates_uids": [],
+        "dominated_by_uids": [],
+        "net_dominance": 0
+      },
+      "model_info": {
+        "base_model": null,
+        "file_size": null,
+        "parameters": null,
+        "architecture": null,
+        "error": "Skipped (use --fetch-hf to enable)"
+      }
+    },
+    {
+      "uid": 28,
+      "hotkey": "5EhwK5Eo",
+      "model": "hO61qjpwxu/Affine-ee4-d2-",
+      "full_model": "hO61qjpwxu/Affine-ee4-d2-",
+      "scores": {
+        "game": 32.66,
+        "game_threshold": 36.61,
+        "game_count": 141,
+        "lgc": 68.46,
+        "lgc_threshold": 72.78,
+        "lgc_count": 260,
+        "print": 13.39,
+        "print_threshold": 17.49,
+        "print_count": 155,
+        "product": 29938.75,
+        "average": 38.17
+      },
+      "weight": 0.0,
+      "is_active": false,
+      "dominance": {
+        "dominates_count": 0,
+        "dominated_by_count": 5,
+        "dominates_uids": [],
+        "dominated_by_uids": [
+          65,
+          66,
+          88,
+          204,
+          83
+        ],
+        "net_dominance": -5
+      },
+      "model_info": {
+        "base_model": null,
+        "file_size": null,
+        "parameters": null,
+        "architecture": null,
+        "error": "Skipped (use --fetch-hf to enable)"
+      }
+    },
+    {
+      "uid": 137,
+      "hotkey": "5H4QxkyK",
+      "model": "AnastasiaFantasy/affine-a",
+      "full_model": "AnastasiaFantasy/affine-a",
+      "scores": {
+        "game": 26.68,
+        "game_threshold": 30.92,
+        "game_count": 109,
+        "lgc": 80.09,
+        "lgc_threshold": 84.03,
+        "lgc_count": 231,
+        "print": 0.0,
+        "print_threshold": 2.0,
+        "print_count": 111,
+        "product": 0.0,
+        "average": 35.59
+      },
+      "weight": 0.0,
+      "is_active": false,
+      "dominance": {
+        "dominates_count": 0,
+        "dominated_by_count": 8,
+        "dominates_uids": [],
+        "dominated_by_uids": [
+          248,
+          138,
+          65,
+          66,
+          55,
+          21,
+          204,
+          213
+        ],
+        "net_dominance": -8
+      },
+      "model_info": {
+        "base_model": null,
+        "file_size": null,
+        "parameters": null,
+        "architecture": null,
+        "error": "Skipped (use --fetch-hf to enable)"
+      }
+    }
+  ],
+  "metadata": {
+    "last_update": "2026-02-09T14:45:07.673963",
+    "source_file": "4.txt"
+  }
+}

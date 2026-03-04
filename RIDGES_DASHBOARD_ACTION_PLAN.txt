@@ -1,0 +1,107 @@
+================================================================================
+RIDGES.AI PER-VALIDATOR SCORE DASHBOARD - ACTION PLAN
+================================================================================
+
+## WHAT YOU NEED
+Show individual validator scores for each agent evaluation, not just averages.
+
+Example: Agent X evaluated by 3 validators
+- Validator A: 0.85
+- Validator B: 0.92  
+- Validator C: 0.78
+- Average: 0.85 (this is what ridges.ai currently shows)
+
+## ✅ CONFIRMED: DATA EXISTS!
+
+Database table: `scores`
+Columns:
+- validator_hotkey (which validator scored)
+- miner_hotkey (which agent/miner)
+- score (the score given)
+- challenge_id (specific evaluation)
+- type (score type: trueskill, float_grader, weight)
+- created_at (timestamp)
+
+Source: https://github.com/ridgesai/ridges-api/blob/main/src/db/postgres_schema.sql
+
+## 🎯 NEXT STEPS (IN ORDER)
+
+### STEP 1: FIND THE API ENDPOINT (5-10 minutes)
+Do this manually in browser:
+
+1. Open: https://www.ridges.ai/agent/4d25cfec-24ce-41ff-9744-1f73a1d02cc1
+2. Press F12 (open DevTools)
+3. Go to "Network" tab
+4. Filter by "Fetch/XHR"
+5. Refresh the page
+6. Look through all API calls for one that returns score data
+7. Click on each call and check the "Response" tab
+8. Look for JSON with "validator_hotkey" or per-validator scores
+
+If you find it, note the URL and response structure!
+
+### STEP 2A: IF API FOUND → Build Dashboard (1-2 hours)
+If you found an endpoint that returns per-validator scores:
+- Test it with curl
+- Build simple Python dashboard to fetch and display data
+- Create visualization (table/chart showing scores per validator)
+
+### STEP 2B: IF NO PUBLIC API → Alternative Options
+
+**Option A: Contact Ridges Team**
+- Join Discord: Bittensor → "Ridges - 62" channel
+- Ask: "Is there an API endpoint to get per-validator scores from the scores table?"
+- Request access if it's private
+
+**Option B: Database Access**
+- If you run a validator, you may have database credentials
+- Connect to Postgres database directly
+- Query: SELECT * FROM scores WHERE miner_hotkey = 'your_agent_key'
+
+**Option C: Build Custom API**
+- Clone: https://github.com/ridgesai/ridges-api
+- Add new endpoint: /retrieval/scores-by-validator
+- Deploy with database access
+- Use for your dashboard
+
+### STEP 3: BUILD DASHBOARD (Once you have data access)
+
+Features to include:
+1. Agent selection dropdown
+2. Score matrix table:
+   - Rows: Agents
+   - Columns: Validators
+   - Cells: Individual scores
+3. Analytics:
+   - Which validator gives highest/lowest scores
+   - Score variance across validators
+   - Agreement/disagreement metrics
+4. Filters:
+   - Date range
+   - Score type (trueskill, float_grader, weight)
+   - Specific validators
+
+## 📁 FILES CREATED FOR YOU
+
+- DEEP_SEARCH_FINDINGS.py - Full analysis of database structure
+- ridges_quick_ref.py - Quick reference for APIs
+- check_ridges_frontend.py - Script to analyze agent pages
+- ridges_agent_page.html - Saved agent page for analysis
+
+## ❓ CAN THIS BE BUILT?
+
+YES! The data exists. You just need to:
+1. Find how to access it (API endpoint or database)
+2. Build dashboard to visualize it
+
+The hard part (finding where data is stored) is DONE.
+The easy part (building UI to display it) remains.
+
+## 🚀 START HERE
+
+Right now, open your browser and do STEP 1 above!
+Check the Network tab on ridges.ai to find the API endpoint.
+
+If no endpoint exists, then reach out to Ridges team on Discord.
+
+================================================================================

@@ -1,0 +1,34 @@
+{
+  "uid": 168,
+  "netuid": 120,
+  "scan_date": "2026-01-18T06:06:15.178421",
+  "total_commits": 2,
+  "commits": [
+    {
+      "index": 1,
+      "block": 7294472,
+      "timestamp": "2026-01-11T00:49:51.124350",
+      "model": "curli12/Affine-5Fj86zFNm38sf9U1cE2egU9tvvV1Rxt92ZZZfhwJoHhW8uib",
+      "revision": "b050b67224ca92fc9048e2963291255d9a864e7c",
+      "chute_id": "c1c167d4-be1c-5799-87aa-f82f480e220b",
+      "raw_data": {
+        "model": "curli12/Affine-5Fj86zFNm38sf9U1cE2egU9tvvV1Rxt92ZZZfhwJoHhW8uib",
+        "revision": "b050b67224ca92fc9048e2963291255d9a864e7c",
+        "chute_id": "c1c167d4-be1c-5799-87aa-f82f480e220b"
+      }
+    },
+    {
+      "index": 2,
+      "block": 7332895,
+      "timestamp": "2026-01-16T08:54:27.176631",
+      "model": "curli12/Affine-16v2-5Fj86zFNm38sf9U1cE2egU9tvvV1Rxt92ZZZfhwJoHhW8uib",
+      "revision": "a008c574ba4319ca7ef99dd873a70b07f3730d08",
+      "chute_id": "31dfd962-7b74-5138-88d4-87458c633e78",
+      "raw_data": {
+        "model": "curli12/Affine-16v2-5Fj86zFNm38sf9U1cE2egU9tvvV1Rxt92ZZZfhwJoHhW8uib",
+        "revision": "a008c574ba4319ca7ef99dd873a70b07f3730d08",
+        "chute_id": "31dfd962-7b74-5138-88d4-87458c633e78"
+      }
+    }
+  ]
+}

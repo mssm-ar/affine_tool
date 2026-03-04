@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miner Dominance Dashboard - Affine Competition</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Courier New', monospace;
+            background: #1a1a2e;
+            color: #eee;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1800px;
+            margin: 0 auto;
+            background: #16213e;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #0f3460;
+        }
+        
+        .header h1 {
+            color: #00d4ff;
+            font-size: 2.2em;
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px rgba(0,212,255,0.5);
+        }
+        
+        .header .subtitle {
+            color: #aaa;
+            font-size: 1em;
+        }
+        
+        .controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #0f3460;
+            border-radius: 8px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .btn {
+            padding: 10px 20px;
+            background: #00d4ff;
+            color: #000;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            font-family: 'Courier New', monospace;
+            transition: all 0.3s;
+        }
+        
+        .btn:hover {
+            background: #00a8cc;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,212,255,0.4);
+        }
+        
+        .btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        
+        .btn-secondary {
+            background: #533483;
+            color: #fff;
+        }
+        
+        .btn-secondary:hover {
+            background: #6a4299;
+        }
+        
+        .search-box {
+            padding: 10px 15px;
+            background: #1a1a2e;
+            border: 2px solid #00d4ff;
+            border-radius: 5px;
+            color: #eee;
+            font-family: 'Courier New', monospace;
+            min-width: 300px;
+        }
+        
+        .stats-bar {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #0f3460;
+            border-radius: 8px;
+        }
+        
+        .stat {
+            text-align: center;
+        }
+        
+        .stat-value {
+            font-size: 2em;
+            color: #00d4ff;
+            font-weight: bold;
+        }
+        
+        .stat-label {
+            font-size: 0.9em;
+            color: #aaa;
+            margin-top: 5px;
+        }
+        
+        .table-container {
+            overflow-x: auto;
+            background: #0f3460;
+            border-radius: 8px;
+            padding: 20px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: 'Courier New', monospace;
+            font-size: 0.95em;
+        }
+        
+        thead {
+            background: #1a1a2e;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        
+        th {
+            padding: 12px 8px;
+            text-align: left;
+            color: #00d4ff;
+            font-weight: bold;
+            border-bottom: 2px solid #00d4ff;
+            white-space: nowrap;
+            cursor: pointer;
+            user-select: none;
+            position: relative;
+        }
+        
+        th:hover {
+            background: #1a1a2e;
+        }
+        
+        th.sortable::after {
+            content: ' ⇅';
+            opacity: 0.3;
+        }
+        
+        th.sorted-asc::after {
+            content: ' ▲';
+            opacity: 1;
+        }
+        
+        th.sorted-desc::after {
+            content: ' ▼';
+            opacity: 1;
+        }
+        
+        th.number {
+            text-align: right;
+        }
+        
+        td {
+            padding: 10px 8px;
+            border-bottom: 1px solid #1a1a2e;
+        }
+        
+        td.number {
+            text-align: right;
+            font-weight: bold;
+        }
+        
+        tbody tr {
+            transition: all 0.2s;
+        }
+        
+        tbody tr {
+            cursor: pointer;
+        }
+        
+        tbody tr:hover {
+            background: #252540 !important;
+            transform: scale(1.01);
+        }
+        
+        tbody tr.expanded {
+            background: #2a2a4a !important;
+        }
+        
+        tr.detail-row {
+            background: #1e1e3a !important;
+            cursor: default !important;
+        }
+        
+        tr.detail-row:hover {
+            background: #1e1e3a !important;
+            transform: none !important;
+        }
+        
+        tr.detail-row td {
+            padding: 20px;
+        }
+        
+        .detail-content {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .detail-section {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .detail-section h3 {
+            color: #00d4ff;
+            margin-bottom: 10px;
+            font-size: 14px;
+            border-bottom: 1px solid #00d4ff;
+            padding-bottom: 5px;
+        }
+        
+        .detail-list {
+            max-height: 200px;
+            overflow-y: auto;
+            font-size: 12px;
+        }
+        
+        .detail-item {
+            padding: 5px;
+            margin: 2px 0;
+            background: #252540;
+            border-radius: 3px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .detail-item:hover {
+            background: #2a2a50;
+        }
+        
+        tbody tr.active {
+            background: rgba(0, 212, 255, 0.1);
+        }
+        
+        .rank {
+            color: #00d4ff;
+            font-weight: bold;
+        }
+        
+        .uid {
+            color: #ffd700;
+        }
+        
+        .hotkey {
+            color: #888;
+            font-size: 0.85em;
+        }
+        
+        .model {
+            color: #aaa;
+            max-width: 300px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        
+        .score {
+            color: #00ff88;
+        }
+        
+        .score.low {
+            color: #ff6b6b;
+        }
+        
+        .score.medium {
+            color: #ffd93d;
+        }
+        
+        .score.high {
+            color: #00ff88;
+        }
+        
+        .dominance {
+            color: #ff00ff;
+            font-weight: bold;
+        }
+        
+        .dominance.positive {
+            color: #00ff88;
+        }
+        
+        .dominance.negative {
+            color: #ff6b6b;
+        }
+        
+        .status {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-size: 0.8em;
+            font-weight: bold;
+        }
+        
+        .status.active {
+            background: #00ff88;
+            color: #000;
+        }
+        
+        .status.inactive {
+            background: #555;
+            color: #aaa;
+        }
+        
+        .size {
+            color: #c792ea;
+        }
+        
+        .product {
+            color: #82aaff;
+            font-weight: bold;
+        }
+        
+        .weight {
+            color: #ffcb6b;
+        }
+        
+        @media (max-width: 1200px) {
+            .model {
+                max-width: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏆 MINER DOMINANCE DASHBOARD</h1>
+            <div class="subtitle" id="last-update">Loading...</div>
+        </div>
+        
+        <div class="controls">
+            <div style="display: flex; gap: 10px;">
+                <button class="btn" onclick="refreshData()" id="refresh-btn">
+                    🔄 REFRESH DATA (Manual)
+                </button>
+            </div>
+            <input type="text" class="search-box" id="search" placeholder="Search UID, hotkey, model..." onkeyup="searchMiners()">
+            <div style="display: flex; gap: 10px;">
+                <button class="btn btn-secondary" onclick="sortTable('dominance')">Sort by Dominance</button>
+                <button class="btn btn-secondary" onclick="sortTable('product')">Sort by Product</button>
+                <button class="btn btn-secondary" onclick="sortTable('weight')">Sort by Weight</button>
+            </div>
+        </div>
+        
+        <div class="stats-bar">
+            <div class="stat">
+                <div class="stat-value" id="total-miners">0</div>
+                <div class="stat-label">Total Miners</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value" id="active-miners">0</div>
+                <div class="stat-label">Active Miners</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value" id="dominance-relations">0</div>
+                <div class="stat-label">Dominance Relations</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value" id="avg-dominance">0</div>
+                <div class="stat-label">Avg Dominance</div>
+            </div>
+        </div>
+        
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th onclick="sortTable('rank')" class="sortable">#</th>
+                        <th onclick="sortTable('uid')" class="sortable">UID</th>
+                        <th>HOTKEY</th>
+                        <th>MODEL</th>
+                        <th onclick="sortTable('game')" class="number sortable">GAME</th>
+                        <th onclick="sortTable('lgc')" class="number sortable">LGC-v2</th>
+                        <th onclick="sortTable('print')" class="number sortable">PRINT</th>
+                        <th onclick="sortTable('product')" class="number sortable">PRODUCT</th>
+                        <th onclick="sortTable('dominance')" class="number sortable">DOMINANCE</th>
+                        <th onclick="sortTable('dominates')" class="number sortable">DOMINATES</th>
+                        <th onclick="sortTable('dominated_by')" class="number sortable">DOM_BY</th>
+                        <th onclick="sortTable('size')" class="sortable">SIZE</th>
+                        <th onclick="sortTable('params')" class="sortable">PARAMS</th>
+                        <th>ARCH</th>
+                        <th onclick="sortTable('weight')" class="number sortable">WEIGHT</th>
+                        <th>STATUS</th>
+                    </tr>
+                </thead>
+                <tbody id="table-body">
+                    <tr>
+                        <td colspan="16" style="text-align: center; padding: 40px; color: #666;">
+                            Loading data...
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    
+    <script>
+        let minersData = [];
+        let autoRefreshEnabled = false;  // Disabled
+        let autoRefreshTimer = null;
+        let currentSort = 'dominance';
+        let currentSortOrder = 'desc';  // 'asc' or 'desc'
+        let expandedRow = null;  // Track which row is expanded
+        
+        // Load data from API
+        function loadData() {
+            fetch('/api/report')
+                .then(r => r.json())
+                .then(data => {
+                    if (data.error) {
+                        console.error('Error loading data:', data.error);
+                        document.getElementById('last-update').textContent = 'Error: ' + data.error;
+                        return;
+                    }
+                    
+                    minersData = data.miners;
+                    updateStats(data.summary);
+                    
+                    // Update last update time
+                    if (data.metadata && data.metadata.last_update) {
+                        const updateTime = new Date(data.metadata.last_update);
+                        document.getElementById('last-update').textContent = 
+                            'Last updated: ' + updateTime.toLocaleString() + ' | Total miners: ' + data.summary.total_miners;
+                    }
+                    
+                    renderTable();
+                })
+                .catch(err => {
+                    console.error('Failed to load data:', err);
+                    document.getElementById('last-update').textContent = 'Failed to load data';
+                });
+        }
+        
+        // Refresh data from server
+        function refreshData() {
+            const btn = document.getElementById('refresh-btn');
+            btn.disabled = true;
+            btn.textContent = '🔄 FETCHING... (2-3 min)';
+            btn.style.opacity = '0.6';
+            
+            // Show loading message
+            document.getElementById('last-update').textContent = 'Fetching latest rankings and model info...';
+            
+            fetch('/api/refresh', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({skip_hf: false})  // Enable HF fetching for SIZE & PARAMS
+            })
+            .then(r => r.json())
+            .then(data => {
+                console.log('Refresh started:', data);
+                
+                // Poll for completion (check every 5 seconds)
+                let pollCount = 0;
+                const maxPolls = 60; // Max 5 minutes (60 * 5s)
+                
+                const pollInterval = setInterval(() => {
+                    pollCount++;
+                    
+                    fetch('/api/status')
+                        .then(r => r.json())
+                        .then(status => {
+                            console.log('Status:', status);
+                            
+                            if (!status.is_updating) {
+                                // Update complete!
+                                clearInterval(pollInterval);
+                                
+                                // Reload data
+                                loadData();
+                                
+                                // Reset button
+                                btn.disabled = false;
+                                btn.textContent = '✅ REFRESH DATA';
+                                btn.style.opacity = '1';
+                                
+                                // Show success message briefly
+                                setTimeout(() => {
+                                    btn.textContent = '🔄 REFRESH DATA (Manual)';
+                                }, 2000);
+                            } else {
+                                // Still updating
+                                const elapsed = pollCount * 5;
+                                btn.textContent = `🔄 UPDATING... (${elapsed}s)`;
+                                document.getElementById('last-update').textContent = 
+                                    `Fetching model info from HuggingFace... ${elapsed}s elapsed`;
+                            }
+                            
+                            // Timeout after max polls
+                            if (pollCount >= maxPolls) {
+                                clearInterval(pollInterval);
+                                btn.disabled = false;
+                                btn.textContent = '⏱️ TIMEOUT - TRY AGAIN';
+                                btn.style.opacity = '1';
+                                setTimeout(() => {
+                                    btn.textContent = '🔄 REFRESH DATA (Manual)';
+                                }, 3000);
+                            }
+                        })
+                        .catch(err => {
+                            console.error('Poll failed:', err);
+                        });
+                }, 5000); // Poll every 5 seconds
+            })
+            .catch(err => {
+                console.error('Refresh failed:', err);
+                btn.disabled = false;
+                btn.textContent = '❌ FAILED';
+                btn.style.opacity = '1';
+                setTimeout(() => {
+                    btn.textContent = '🔄 REFRESH DATA (Manual)';
+                }, 2000);
+            });
+        }
+        
+        // Toggle auto-refresh
+        function toggleAutoRefresh() {
+            autoRefreshEnabled = !autoRefreshEnabled;
+            const btn = document.getElementById('auto-refresh-btn');
+            
+            if (autoRefreshEnabled) {
+                btn.textContent = '⏸️ AUTO: ON';
+                btn.style.background = '#533483';
+                startAutoRefresh();
+            } else {
+                btn.textContent = '▶️ AUTO: OFF';
+                btn.style.background = '#555';
+                stopAutoRefresh();
+            }
+        }
+        
+        // Start auto-refresh (every 60 seconds)
+        function startAutoRefresh() {
+            stopAutoRefresh();
+            autoRefreshTimer = setInterval(() => {
+                if (autoRefreshEnabled) {
+                    console.log('Auto-refresh triggered');
+                    loadData();
+                }
+            }, 60000);
+        }
+        
+        // Stop auto-refresh
+        function stopAutoRefresh() {
+            if (autoRefreshTimer) {
+                clearInterval(autoRefreshTimer);
+                autoRefreshTimer = null;
+            }
+        }
+        
+        // Sort table
+        function sortTable(by) {
+            if (currentSort === by) {
+                // Toggle sort order if clicking same column
+                currentSortOrder = currentSortOrder === 'desc' ? 'asc' : 'desc';
+            } else {
+                // New column, default to descending
+                currentSort = by;
+                currentSortOrder = 'desc';
+            }
+            expandedRow = null;  // Close expanded row when sorting
+            renderTable();
+        }
+        
+        // Toggle row details
+        function toggleRowDetails(uid) {
+            if (expandedRow === uid) {
+                expandedRow = null;
+            } else {
+                expandedRow = uid;
+            }
+            renderTable();
+        }
+        
+        // Search miners
+        function searchMiners() {
+            renderTable();
+        }
+        
+        // Update stats
+        function updateStats(summary) {
+            document.getElementById('total-miners').textContent = summary.total_miners;
+            document.getElementById('active-miners').textContent = summary.active_miners;
+            document.getElementById('dominance-relations').textContent = summary.total_dominance_relations;
+            document.getElementById('avg-dominance').textContent = 
+                (summary.total_dominance_relations / summary.total_miners).toFixed(1);
+        }
+        
+        // Get score color class
+        function getScoreClass(score) {
+            if (score >= 60) return 'high';
+            if (score >= 30) return 'medium';
+            return 'low';
+        }
+        
+        // Get dominance class
+        function getDominanceClass(dom) {
+            if (dom > 0) return 'positive';
+            if (dom < 0) return 'negative';
+            return '';
+        }
+        
+        // Render table
+        function renderTable() {
+            let filtered = [...minersData];
+            
+            // Search filter
+            const search = document.getElementById('search').value.toLowerCase();
+            if (search) {
+                filtered = filtered.filter(m =>
+                    m.uid.toString().includes(search) ||
+                    m.hotkey.toLowerCase().includes(search) ||
+                    m.model.toLowerCase().includes(search)
+                );
+            }
+            
+            // Sort based on current column
+            const sortMultiplier = currentSortOrder === 'desc' ? -1 : 1;
+            
+            filtered.sort((a, b) => {
+                let valA, valB;
+                
+                switch(currentSort) {
+                    case 'rank':
+                        return 0; // Keep original order for rank
+                    case 'uid':
+                        valA = a.uid;
+                        valB = b.uid;
+                        break;
+                    case 'game':
+                        valA = a.scores.game;
+                        valB = b.scores.game;
+                        break;
+                    case 'lgc':
+                        valA = a.scores.lgc;
+                        valB = b.scores.lgc;
+                        break;
+                    case 'print':
+                        valA = a.scores.print;
+                        valB = b.scores.print;
+                        break;
+                    case 'product':
+                        valA = a.scores.product;
+                        valB = b.scores.product;
+                        break;
+                    case 'dominance':
+                        valA = a.dominance.net_dominance;
+                        valB = b.dominance.net_dominance;
+                        break;
+                    case 'dominates':
+                        valA = a.dominance.dominates_count;
+                        valB = b.dominance.dominates_count;
+                        break;
+                    case 'dominated_by':
+                        valA = a.dominance.dominated_by_count;
+                        valB = b.dominance.dominated_by_count;
+                        break;
+                    case 'weight':
+                        valA = a.weight;
+                        valB = b.weight;
+                        break;
+                    case 'size':
+                        // Parse size (e.g., "22.9GB" -> 22.9)
+                        valA = parseFloat(a.model_info.file_size) || 0;
+                        valB = parseFloat(b.model_info.file_size) || 0;
+                        break;
+                    case 'params':
+                        // Parse params (e.g., "10.9B" -> 10.9)
+                        valA = parseFloat(a.model_info.parameters) || 0;
+                        valB = parseFloat(b.model_info.parameters) || 0;
+                        break;
+                    default:
+                        valA = a.dominance.net_dominance;
+                        valB = b.dominance.net_dominance;
+                }
+                
+                return (valB - valA) * sortMultiplier;
+            });
+            
+            // Update header sort indicators
+            document.querySelectorAll('th').forEach(th => {
+                th.classList.remove('sorted-asc', 'sorted-desc');
+            });
+            
+            const sortMap = {
+                'rank': 0, 'uid': 1, 'game': 4, 'lgc': 5, 'print': 6, 
+                'product': 7, 'dominance': 8, 'dominates': 9, 'dominated_by': 10,
+                'size': 11, 'params': 12, 'weight': 14
+            };
+            
+            if (sortMap[currentSort] !== undefined) {
+                const thIndex = sortMap[currentSort];
+                const headers = document.querySelectorAll('thead th');
+                if (headers[thIndex]) {
+                    headers[thIndex].classList.add(`sorted-${currentSortOrder}`);
+                }
+            }
+            
+            // Render rows
+            const tbody = document.getElementById('table-body');
+            if (filtered.length === 0) {
+                tbody.innerHTML = '<tr><td colspan="16" style="text-align: center; padding: 40px; color: #666;">No miners found</td></tr>';
+                return;
+            }
+            
+            let html = '';
+            filtered.forEach((m, i) => {
+                const isExpanded = expandedRow === m.uid;
+                
+                // Main row
+                html += `
+                <tr class="${m.is_active ? 'active' : ''} ${isExpanded ? 'expanded' : ''}" onclick="toggleRowDetails(${m.uid})">
+                    <td class="rank">${i + 1}</td>
+                    <td class="uid">${m.uid}</td>
+                    <td class="hotkey">${m.hotkey.substring(0, 10)}...</td>
+                    <td class="model" title="${m.full_model || m.model}">${m.model}</td>
+                    <td class="number score ${getScoreClass(m.scores.game)}">${m.scores.game.toFixed(2)}</td>
+                    <td class="number score ${getScoreClass(m.scores.lgc)}">${m.scores.lgc.toFixed(2)}</td>
+                    <td class="number score ${getScoreClass(m.scores.print)}">${m.scores.print.toFixed(2)}</td>
+                    <td class="number product">${m.scores.product.toFixed(0)}</td>
+                    <td class="number dominance ${getDominanceClass(m.dominance.net_dominance)}">${m.dominance.net_dominance > 0 ? '+' : ''}${m.dominance.net_dominance}</td>
+                    <td class="number dominance positive">${m.dominance.dominates_count}</td>
+                    <td class="number dominance negative">${m.dominance.dominated_by_count}</td>
+                    <td class="size">${m.model_info.file_size || 'N/A'}</td>
+                    <td class="size">${m.model_info.parameters || 'N/A'}</td>
+                    <td class="model" title="${m.model_info.architecture || 'Unknown'}">${m.model_info.architecture || 'N/A'}</td>
+                    <td class="number weight">${(m.weight * 100).toFixed(2)}%</td>
+                    <td><span class="status ${m.is_active ? 'active' : 'inactive'}">${m.is_active ? 'ACTIVE' : 'INACTIVE'}</span></td>
+                </tr>`;
+                
+                // Detail row (if expanded)
+                if (isExpanded) {
+                    html += `
+                <tr class="detail-row">
+                    <td colspan="16">
+                        <div class="detail-content">
+                            <div class="detail-section">
+                                <h3>📊 SAMPLE COUNTS</h3>
+                                <div class="detail-item">
+                                    <span>GAME:</span>
+                                    <span>${m.scores.game_count}/200 samples</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span>LGC-v2:</span>
+                                    <span>${m.scores.lgc_count}/200 samples</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span>PRINT:</span>
+                                    <span>${m.scores.print_count}/200 samples</span>
+                                </div>
+                            </div>
+                            
+                            <div class="detail-section">
+                                <h3>👑 DOMINATES (${m.dominance.dominates_count} miners)</h3>
+                                <div class="detail-list">
+                                    ${m.dominance.dominates_uids.length === 0 ? 
+                                        '<div class="detail-item"><span>None</span></div>' :
+                                        m.dominance.dominates_uids.map(uid => {
+                                            const dominated = minersData.find(miner => miner.uid === uid);
+                                            if (!dominated) return '';
+                                            return `<div class="detail-item">
+                                                <span>UID ${uid} - ${dominated.model.substring(0, 20)}</span>
+                                                <span style="color: #666; font-size: 10px;">G:${dominated.scores.game.toFixed(1)} L:${dominated.scores.lgc.toFixed(1)} P:${dominated.scores.print.toFixed(1)}</span>
+                                            </div>`;
+                                        }).join('')
+                                    }
+                                </div>
+                            </div>
+                            
+                            <div class="detail-section">
+                                <h3>⚔️ DOMINATED BY (${m.dominance.dominated_by_count} miners)</h3>
+                                <div class="detail-list">
+                                    ${m.dominance.dominated_by_uids.length === 0 ? 
+                                        '<div class="detail-item"><span>None</span></div>' :
+                                        m.dominance.dominated_by_uids.map(uid => {
+                                            const dominator = minersData.find(miner => miner.uid === uid);
+                                            if (!dominator) return '';
+                                            return `<div class="detail-item">
+                                                <span>UID ${uid} - ${dominator.model.substring(0, 20)}</span>
+                                                <span style="color: #666; font-size: 10px;">G:${dominator.scores.game.toFixed(1)} L:${dominator.scores.lgc.toFixed(1)} P:${dominator.scores.print.toFixed(1)}</span>
+                                            </div>`;
+                                        }).join('')
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    </td>
+                </tr>`;
+                }
+            });
+            
+            tbody.innerHTML = html;
+        }
+        
+        // Initial load
+        loadData();
+        // Auto-refresh disabled by default
+    </script>
+</body>
+</html>

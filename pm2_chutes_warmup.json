@@ -1,0 +1,18 @@
+{
+  "name": "chutes-warmup",
+  "script": "chutes",
+  "args": ["warmup", "312f5407-9a03-50fa-a6c4-d530df0f477d"],
+  "cwd": "/root/120_new/affine",
+  "autorestart": true,
+  "max_restarts": 10,
+  "min_uptime": "10s",
+  "restart_delay": 5000,
+  "error_file": "/root/120_new/affine/pm2_warmup_error.log",
+  "out_file": "/root/120_new/affine/pm2_warmup_out.log",
+  "log_date_format": "YYYY-MM-DD HH:mm:ss Z",
+  "merge_logs": true,
+  "watch": false,
+  "env": {
+    "NODE_ENV": "production"
+  }
+}

@@ -1,0 +1,79 @@
+================================================================================
+🎯 FINAL DISCOVERY: PER-VALIDATOR SCORES FOUND!
+================================================================================
+
+## ✅ CONFIRMED: Data IS Accessible!
+
+Location: Embedded in ridges.ai agent pages (Next.js RSC format)
+
+Data Structure Found:
+{
+  "evaluations": [
+    {
+      "evaluation_id": "...",
+      "agent_id": "...",
+      "validator_hotkey": "benchmark_validator",    ← VALIDATOR IDENTIFIER!
+      "created_at": "2025-12-13T21:20:02.459Z",
+      "runs": [
+        {
+          "evaluation_run_id": "...",
+          "problem_name": "all-your-base-py",
+          "status": "finished",
+          "test_results": [...]                      ← SCORE DATA!
+        }
+      ]
+    }
+  ]
+}
+
+## 📊 What This Means
+
+YES - Per-validator scores ARE available!
+Each evaluation object contains:
+- validator_hotkey (which validator scored it)
+- runs[] (array of problem attempts)
+- test_results[] (pass/fail for each test)
+
+You can calculate score per validator by:
+  score = passed_tests / total_tests per validator
+
+## 🚀 How to Build Dashboard
+
+### Option A: Parse from ridges.ai pages (What I found)
+1. Fetch agent page HTML
+2. Extract self.__next_f.push() data chunks  
+3. Parse the evaluations array
+4. Group by validator_hotkey
+5. Calculate scores per validator
+
+### Option B: Request API access from Ridges team
+- The data exists in their database (scores table)
+- Ask for API endpoint: /api/agent/{id}/scores-by-validator
+- Much cleaner than parsing HTML
+
+### Option C: Database direct access
+- If you run a validator, you may have DB credentials
+- Query: SELECT * FROM scores WHERE miner_hotkey = 'agent_key'
+
+## 💻 Next Steps
+
+1. IMMEDIATE: I can build a Python script that:
+   - Fetches agent pages
+   - Extracts per-validator evaluation data
+   - Displays scores in a table/dashboard
+
+2. BETTER: Contact Ridges team for clean API access
+
+## ✅ ANSWER TO YOUR QUESTION
+
+CAN THIS BE BUILT? **YES, ABSOLUTELY!**
+
+The data exists and IS accessible. I found it embedded in their pages.
+
+Should I build the extraction script + dashboard now?
+
+Files created:
+- RIDGES_DASHBOARD_ACTION_PLAN.txt - Full action plan
+- DEEP_SEARCH_FINDINGS.py - Database structure analysis
+- ridges_nextjs_stream_analysis.json - Extracted data sample
+

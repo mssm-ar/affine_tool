@@ -1,0 +1,138 @@
+{
+  "uid": 31,
+  "netuid": 120,
+  "scan_date": "2026-01-20T04:53:20.508209",
+  "total_commits": 10,
+  "commits": [
+    {
+      "index": 1,
+      "block": 7125178,
+      "timestamp": "2025-12-18T12:31:20.039699",
+      "model": "cri000/Affine-taichi61",
+      "revision": "103d86cf0b7d4d706dc18f1d949192fc508593b0",
+      "chute_id": "72456ac0-692a-56a0-a933-0e7dadbedcb6",
+      "raw_data": {
+        "model": "cri000/Affine-taichi61",
+        "revision": "103d86cf0b7d4d706dc18f1d949192fc508593b0",
+        "chute_id": "72456ac0-692a-56a0-a933-0e7dadbedcb6"
+      }
+    },
+    {
+      "index": 2,
+      "block": 7147418,
+      "timestamp": "2025-12-21T14:39:20.091620",
+      "model": "curli12/Affine-kong28",
+      "revision": "f170ce1d6030c60897df622dddbe26a10be6cc96",
+      "chute_id": "c5ebb1cc-cdba-53f6-b24c-05669b621ff4",
+      "raw_data": {
+        "model": "curli12/Affine-kong28",
+        "revision": "f170ce1d6030c60897df622dddbe26a10be6cc96",
+        "chute_id": "c5ebb1cc-cdba-53f6-b24c-05669b621ff4"
+      }
+    },
+    {
+      "index": 3,
+      "block": 7148043,
+      "timestamp": "2025-12-21T16:44:20.143310",
+      "model": "curli12/Affine-kong31",
+      "revision": "c4c33c3106a5ec4a34a5814b8029d48a31a4e457",
+      "chute_id": "93dcdf8b-6a4c-581f-b6e7-21a41a30cafa",
+      "raw_data": {
+        "model": "curli12/Affine-kong31",
+        "revision": "c4c33c3106a5ec4a34a5814b8029d48a31a4e457",
+        "chute_id": "93dcdf8b-6a4c-581f-b6e7-21a41a30cafa"
+      }
+    },
+    {
+      "index": 4,
+      "block": 7168861,
+      "timestamp": "2025-12-24T14:07:56.194959",
+      "model": "curli12/Affine-tom11",
+      "revision": "f54dc6457c5fd9c04744472f3a4c4db47033cba2",
+      "chute_id": "10ec193f-8eb1-5d97-9e10-4f94f256ba8c",
+      "raw_data": {
+        "model": "curli12/Affine-tom11",
+        "revision": "f54dc6457c5fd9c04744472f3a4c4db47033cba2",
+        "chute_id": "10ec193f-8eb1-5d97-9e10-4f94f256ba8c"
+      }
+    },
+    {
+      "index": 5,
+      "block": 7245836,
+      "timestamp": "2026-01-04T06:42:56.246913",
+      "model": "curli12/Affine-1.5",
+      "revision": "3f964a619ec6e3410adbb9044a459a524d56f07c",
+      "chute_id": "2791d884-005c-5ce3-8eb7-110a69592663",
+      "raw_data": {
+        "model": "curli12/Affine-1.5",
+        "revision": "3f964a619ec6e3410adbb9044a459a524d56f07c",
+        "chute_id": "2791d884-005c-5ce3-8eb7-110a69592663"
+      }
+    },
+    {
+      "index": 6,
+      "block": 7287709,
+      "timestamp": "2026-01-10T02:17:32.298614",
+      "model": "curli12/Affine-1.10DD_01",
+      "revision": "f5b3ed65a13c170a72b938564b86e1255832899c",
+      "chute_id": "62fa4d35-3b44-5235-ac6f-66c5c79e7880",
+      "raw_data": {
+        "model": "curli12/Affine-1.10DD_01",
+        "revision": "f5b3ed65a13c170a72b938564b86e1255832899c",
+        "chute_id": "62fa4d35-3b44-5235-ac6f-66c5c79e7880"
+      }
+    },
+    {
+      "index": 7,
+      "block": 7333187,
+      "timestamp": "2026-01-16T09:53:08.350817",
+      "model": "curli12/Affine-16-5FZNvCq99HQubesSSKumcEfmXckRhHadCw7sPf6Zq9gUnoxr",
+      "revision": "00b8ad5bde870ee28b5f4a63cd619c84a07636b8",
+      "chute_id": "6f420a1d-8bd7-5a2a-9f86-a755192809cf",
+      "raw_data": {
+        "model": "curli12/Affine-16-5FZNvCq99HQubesSSKumcEfmXckRhHadCw7sPf6Zq9gUnoxr",
+        "revision": "00b8ad5bde870ee28b5f4a63cd619c84a07636b8",
+        "chute_id": "6f420a1d-8bd7-5a2a-9f86-a755192809cf"
+      }
+    },
+    {
+      "index": 8,
+      "block": 7333979,
+      "timestamp": "2026-01-16T12:31:32.402982",
+      "model": "curli12/Affine-16-5FZNvCq99HQubesSSKumcEfmXckRhHadCw7sPf6Zq9gUnoxr",
+      "revision": "d92fad96226d5a0d34328cd4cdd37d87ca5d4d90",
+      "chute_id": "6f420a1d-8bd7-5a2a-9f86-a755192809cf",
+      "raw_data": {
+        "model": "curli12/Affine-16-5FZNvCq99HQubesSSKumcEfmXckRhHadCw7sPf6Zq9gUnoxr",
+        "revision": "d92fad96226d5a0d34328cd4cdd37d87ca5d4d90",
+        "chute_id": "6f420a1d-8bd7-5a2a-9f86-a755192809cf"
+      }
+    },
+    {
+      "index": 9,
+      "block": 7345506,
+      "timestamp": "2026-01-18T02:56:56.454736",
+      "model": "curli12/Affine-18v2-5FZNvCq99HQubesSSKumcEfmXckRhHadCw7sPf6Zq9gUnoxr",
+      "revision": "c6f3353eb87d42d2ce9c94a5d1b609eba68c8bc2",
+      "chute_id": "b21a31ea-f8bf-598b-8b0a-d009c38ad368",
+      "raw_data": {
+        "model": "curli12/Affine-18v2-5FZNvCq99HQubesSSKumcEfmXckRhHadCw7sPf6Zq9gUnoxr",
+        "revision": "c6f3353eb87d42d2ce9c94a5d1b609eba68c8bc2",
+        "chute_id": "b21a31ea-f8bf-598b-8b0a-d009c38ad368"
+      }
+    },
+    {
+      "index": 10,
+      "block": 7346095,
+      "timestamp": "2026-01-18T04:54:44.506616",
+      "model": "curli12/Affine-18-5FZNvCq99HQubesSSKumcEfmXckRhHadCw7sPf6Zq9gUnoxr",
+      "revision": "a6ad951c49683dbef93618fab0cb5b0b6a048669",
+      "chute_id": "6593570b-2e2c-56f7-9f1c-74b28799dda1",
+      "raw_data": {
+        "model": "curli12/Affine-18-5FZNvCq99HQubesSSKumcEfmXckRhHadCw7sPf6Zq9gUnoxr",
+        "revision": "a6ad951c49683dbef93618fab0cb5b0b6a048669",
+        "chute_id": "6593570b-2e2c-56f7-9f1c-74b28799dda1"
+      }
+    }
+  ]
+}
